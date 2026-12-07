@@ -1,0 +1,20 @@
+{
+  "name": "ndop",
+  "package": "ndop",
+  "version": "1.0.0",
+  "title": "مكتبة ndop — مكتبة ndop للغة APL للغة APL",
+  "description": "مكتبة ndop للغة APL. كلمات عربية للغة APL تلف حزمة ndop.",
+  "entry": "ndop_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ndop"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ndop"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ndop"
+}
