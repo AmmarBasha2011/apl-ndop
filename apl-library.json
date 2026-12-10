@@ -3,7 +3,7 @@
  "package": "ndop",
  "version": "1.0.0",
  "title": "مكتبة ndop للغة APL",
- "description": "مكتبة ndop للغة APL. كلمات عربية للغة APL تلف حزمة ndop.",
+ "description": "تنزيل بيانات وقوع الأنواع من قاعدة NCA CR بأسماء عربية: البحث وملفات CSV والشكل.",
  "entry": "ndop_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
